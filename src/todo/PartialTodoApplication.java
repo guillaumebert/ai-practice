@@ -5,7 +5,7 @@ import java.util.List;
 import java.util.UUID;
 
 /**
- * Partial {@link TodoApplication}: list and create are implemented; other operations throw until needed.
+ * In-memory {@link TodoApplication} grown test-by-test: title-based ops affect the first matching todo only.
  */
 public final class PartialTodoApplication implements TodoApplication {
 
