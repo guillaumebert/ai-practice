@@ -11,23 +11,26 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
  */
 public final class TodoAppDriver {
 
-	private final BrokenTodoApplication app;
+	private final TodoApplication app;
 	private List<Todo> lastList;
 
-	public TodoAppDriver(BrokenTodoApplication app) {
+	public TodoAppDriver(TodoApplication app) {
 		this.app = app;
 	}
 
 	public void given_noTodos() {
-		app.seedForGiven();
+		// Relies on a fresh application instance per test.
 	}
 
 	public void given_todosWithTitles(String... titles) {
-		app.seedForGiven(titles);
+		for (String title : titles) {
+			app.createTodo(title);
+		}
 	}
 
 	public void given_completedTodoTitled(String title) {
-		app.seedCompletedTodoForGiven(title);
+		app.createTodo(title);
+		app.setCompleted(title, true);
 	}
 
 	public void when_openTodoList() {

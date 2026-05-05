@@ -8,12 +8,12 @@ import org.junit.jupiter.api.Test;
 @DisplayName("Todo app scenarios")
 class TodoAppTest {
 
-	private BrokenTodoApplication app;
+	private TodoApplication app;
 	private TodoAppDriver driver;
 
 	@BeforeEach
 	void setUp() {
-		app = new BrokenTodoApplication();
+		app = new PartialTodoApplication();
 		driver = new TodoAppDriver(app);
 	}
 
