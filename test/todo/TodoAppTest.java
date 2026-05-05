@@ -108,7 +108,6 @@ class TodoAppTest {
 	@DisplayName("Delete a todo")
 	class DeleteTodo {
 
-		/*
 		@Test
 		@DisplayName("Given I have \"A\" and \"B\", when I delete \"A\", then only \"B\" remains")
 		void removesOneTodo() {
@@ -120,6 +119,7 @@ class TodoAppTest {
 			driver.then_seesTodoTitled("B");
 		}
 
+		/*
 		@Test
 		@DisplayName("Given I have only \"Only one\", when I delete it, then the list is empty")
 		void lastTodoRemovedLeavesEmptyList() {

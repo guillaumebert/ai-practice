@@ -36,7 +36,12 @@ public final class PartialTodoApplication implements TodoApplication {
 
 	@Override
 	public void deleteByTitle(String title) {
-		throw new UnsupportedOperationException("not implemented");
+		for (int i = 0; i < items.size(); i++) {
+			if (items.get(i).title().equals(title)) {
+				items.remove(i);
+				return;
+			}
+		}
 	}
 
 	@Override
