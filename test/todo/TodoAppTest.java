@@ -69,7 +69,6 @@ class TodoAppTest {
 	@DisplayName("Update a todo")
 	class UpdateTodo {
 
-		/*
 		@Test
 		@DisplayName("Given I have \"Old title\", when I rename to \"New title\", then only the new title is visible")
 		void renameTodo() {
@@ -80,6 +79,7 @@ class TodoAppTest {
 			driver.then_doesNotSeeTodoTitled("Old title");
 		}
 
+		/*
 		@Test
 		@DisplayName("Given I have incomplete \"Finish report\", when I mark it completed, then it is completed")
 		void markCompleted() {
