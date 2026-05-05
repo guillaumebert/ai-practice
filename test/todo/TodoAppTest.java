@@ -54,7 +54,6 @@ class TodoAppTest {
 			driver.then_seesTodoTitled("Walk the dog");
 		}
 
-		/*
 		@Test
 		@DisplayName("Given I have \"Buy milk\", when I create \"Pay rent\", then the list has 2 todos")
 		void newTodoAppearsAlongsideExisting() {
@@ -64,7 +63,6 @@ class TodoAppTest {
 			driver.then_listSize(2);
 			driver.then_seesTodoTitled("Pay rent");
 		}
-		*/
 	}
 
 	@Nested
