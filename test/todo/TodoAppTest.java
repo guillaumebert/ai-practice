@@ -93,7 +93,6 @@ class TodoAppTest {
 	@DisplayName("Duplicate a todo")
 	class DuplicateTodo {
 
-		/*
 		@Test
 		@DisplayName("Duplicate is independent of the original (completed vs incomplete)")
 		void duplicateIsIndependentOfOriginal() {
@@ -103,7 +102,6 @@ class TodoAppTest {
 			driver.then_todosWithTitleCount("Done task", 2);
 			driver.then_forTitle_oneCompletedAndOneIncomplete("Done task");
 		}
-		*/
 	}
 
 	@Nested

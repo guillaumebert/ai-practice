@@ -52,6 +52,11 @@ public final class PartialTodoApplication implements TodoApplication {
 
 	@Override
 	public void duplicateByTitle(String title) {
-		throw new UnsupportedOperationException("not implemented");
+		for (Todo t : items) {
+			if (t.title().equals(title)) {
+				items.add(new Todo(UUID.randomUUID().toString(), t.title(), false));
+				return;
+			}
+		}
 	}
 }
