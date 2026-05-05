@@ -79,7 +79,6 @@ class TodoAppTest {
 			driver.then_doesNotSeeTodoTitled("Old title");
 		}
 
-		/*
 		@Test
 		@DisplayName("Given I have incomplete \"Finish report\", when I mark it completed, then it is completed")
 		void markCompleted() {
@@ -88,7 +87,6 @@ class TodoAppTest {
 			driver.when_openTodoList();
 			driver.then_todoIsCompleted("Finish report");
 		}
-		*/
 	}
 
 	@Nested

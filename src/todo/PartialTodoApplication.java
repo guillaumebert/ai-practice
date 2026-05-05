@@ -41,7 +41,13 @@ public final class PartialTodoApplication implements TodoApplication {
 
 	@Override
 	public void setCompleted(String title, boolean completed) {
-		throw new UnsupportedOperationException("not implemented");
+		for (int i = 0; i < items.size(); i++) {
+			Todo t = items.get(i);
+			if (t.title().equals(title)) {
+				items.set(i, new Todo(t.id(), t.title(), completed));
+				return;
+			}
+		}
 	}
 
 	@Override
