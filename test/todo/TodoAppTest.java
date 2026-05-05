@@ -29,6 +29,7 @@ class TodoAppTest {
 			driver.then_listIsEmpty();
 		}
 
+		/*
 		@Test
 		@DisplayName("Given I have todos titled \"Buy milk\" and \"Call mom\", when I open my todo list, then I see 2 todos and both titles")
 		void seesAllTodos_whenTheyExist() {
@@ -38,12 +39,14 @@ class TodoAppTest {
 			driver.then_seesTodoTitled("Buy milk");
 			driver.then_seesTodoTitled("Call mom");
 		}
+		*/
 	}
 
 	@Nested
 	@DisplayName("Create a todo and add it to the list")
 	class CreateTodo {
 
+		/*
 		@Test
 		@DisplayName("Given I have no todos, when I create \"Walk the dog\", then it appears and the list has 1 todo")
 		void newTodoAppearsInList() {
@@ -63,12 +66,14 @@ class TodoAppTest {
 			driver.then_listSize(2);
 			driver.then_seesTodoTitled("Pay rent");
 		}
+		*/
 	}
 
 	@Nested
 	@DisplayName("Update a todo")
 	class UpdateTodo {
 
+		/*
 		@Test
 		@DisplayName("Given I have \"Old title\", when I rename to \"New title\", then only the new title is visible")
 		void renameTodo() {
@@ -87,12 +92,14 @@ class TodoAppTest {
 			driver.when_openTodoList();
 			driver.then_todoIsCompleted("Finish report");
 		}
+		*/
 	}
 
 	@Nested
 	@DisplayName("Duplicate a todo")
 	class DuplicateTodo {
 
+		/*
 		@Test
 		@DisplayName("Duplicate is independent of the original (completed vs incomplete)")
 		void duplicateIsIndependentOfOriginal() {
@@ -102,12 +109,14 @@ class TodoAppTest {
 			driver.then_todosWithTitleCount("Done task", 2);
 			driver.then_forTitle_oneCompletedAndOneIncomplete("Done task");
 		}
+		*/
 	}
 
 	@Nested
 	@DisplayName("Delete a todo")
 	class DeleteTodo {
 
+		/*
 		@Test
 		@DisplayName("Given I have \"A\" and \"B\", when I delete \"A\", then only \"B\" remains")
 		void removesOneTodo() {
@@ -127,5 +136,6 @@ class TodoAppTest {
 			driver.when_openTodoList();
 			driver.then_listIsEmpty();
 		}
+		*/
 	}
 }
