@@ -29,7 +29,6 @@ class TodoAppTest {
 			driver.then_listIsEmpty();
 		}
 
-		/*
 		@Test
 		@DisplayName("Given I have todos titled \"Buy milk\" and \"Call mom\", when I open my todo list, then I see 2 todos and both titles")
 		void seesAllTodos_whenTheyExist() {
@@ -39,7 +38,6 @@ class TodoAppTest {
 			driver.then_seesTodoTitled("Buy milk");
 			driver.then_seesTodoTitled("Call mom");
 		}
-		*/
 	}
 
 	@Nested

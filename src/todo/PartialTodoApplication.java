@@ -1,21 +1,26 @@
 package todo;
 
+import java.util.ArrayList;
 import java.util.List;
+import java.util.UUID;
 
 /**
- * Minimal {@link TodoApplication}: only listing is implemented (empty list). Other operations
- * are left for later.
+ * Partial {@link TodoApplication}: list and create are implemented; other operations throw until needed.
  */
 public final class PartialTodoApplication implements TodoApplication {
 
+	private final List<Todo> items = new ArrayList<>();
+
 	@Override
 	public List<Todo> listTodos() {
-		return List.of();
+		return List.copyOf(items);
 	}
 
 	@Override
 	public Todo createTodo(String title) {
-		throw new UnsupportedOperationException("not implemented");
+		Todo t = new Todo(UUID.randomUUID().toString(), title, false);
+		items.add(t);
+		return t;
 	}
 
 	@Override
