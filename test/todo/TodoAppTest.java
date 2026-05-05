@@ -119,7 +119,6 @@ class TodoAppTest {
 			driver.then_seesTodoTitled("B");
 		}
 
-		/*
 		@Test
 		@DisplayName("Given I have only \"Only one\", when I delete it, then the list is empty")
 		void lastTodoRemovedLeavesEmptyList() {
@@ -128,6 +127,5 @@ class TodoAppTest {
 			driver.when_openTodoList();
 			driver.then_listIsEmpty();
 		}
-		*/
 	}
 }
