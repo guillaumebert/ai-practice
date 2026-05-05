@@ -44,7 +44,6 @@ class TodoAppTest {
 	@DisplayName("Create a todo and add it to the list")
 	class CreateTodo {
 
-		/*
 		@Test
 		@DisplayName("Given I have no todos, when I create \"Walk the dog\", then it appears and the list has 1 todo")
 		void newTodoAppearsInList() {
@@ -55,6 +54,7 @@ class TodoAppTest {
 			driver.then_seesTodoTitled("Walk the dog");
 		}
 
+		/*
 		@Test
 		@DisplayName("Given I have \"Buy milk\", when I create \"Pay rent\", then the list has 2 todos")
 		void newTodoAppearsAlongsideExisting() {
